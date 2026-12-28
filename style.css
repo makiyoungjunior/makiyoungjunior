@@ -127,3 +127,27 @@ li {
         letter-spacing: 1px;
     }
 }
+/* Navigation Menu */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #111C30;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #E5E7EB;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #38BDF8;
+}
