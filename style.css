@@ -341,3 +341,60 @@ li {
     color: #94A3B8;
     margin-top: 30px;
 }
+
+/* Professional Layout Improvements */
+
+/* Smooth navigation between sections */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Consistent sizing */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Improved section spacing */
+
+section {
+    scroll-margin-top: 30px;
+}
+
+/* Consistent heading appearance */
+
+section h2 {
+    letter-spacing: 0.5px;
+}
+
+/* Better mobile layout */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .projects-section,
+    .skills-section {
+        padding: 10px;
+    }
+
+    .contact-section {
+        padding: 30px 20px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
