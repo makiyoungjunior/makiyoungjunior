@@ -151,3 +151,32 @@ li {
 .navbar a:hover {
     color: #38BDF8;
 }
+/* About Me Section */
+
+.about-section {
+    background-color: #111C30;
+    padding: 40px;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 1000px;
+    border-left: 4px solid #38BDF8;
+}
+
+.about-section h2 {
+    color: #38BDF8;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+.about-section p {
+    color: #CBD5E1;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 25px;
+    }
+}
