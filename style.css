@@ -64,3 +64,66 @@ li {
         font-size: 22px;
     }
 }
+/* Professional Homepage Header */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #0B1120, #162B4D);
+    border-radius: 12px;
+    margin-bottom: 50px;
+}
+
+.hero-label {
+    color: #38BDF8;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #7DD3FC;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+.hero-specialization {
+    color: #38BDF8;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 25px auto;
+}
+
+.hero-description {
+    color: #CBD5E1;
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 17px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .hero-label {
+        letter-spacing: 1px;
+    }
+}
