@@ -398,3 +398,45 @@ section h2 {
         scroll-behavior: auto;
     }
 }
+
+/* Project Status Label-new style */
+
+.project-status {
+    display: inline-block;
+    background-color: #163A52;
+    color: #7DD3FC;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Project Objectives */
+
+.project-card h4 {
+    color: #E5E7EB;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+.project-card ul {
+    background: transparent;
+    border: none;
+    padding: 0 0 0 20px;
+}
+
+.project-card li {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Project Tools */
+
+.project-tools {
+    color: #38BDF8 !important;
+    font-size: 13px !important;
+    font-weight: bold;
+    margin-top: 25px;
+}
