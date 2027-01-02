@@ -480,3 +480,28 @@ section h2 {
 .project-link:hover {
     background-color: #7DD3FC;
 }
+/* Engineering Project Results */
+
+.project-results {
+    background-color: #0B1729;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 1px solid #233554;
+}
+
+.project-results h4 {
+    color: #38BDF8;
+    margin-top: 0;
+}
+
+.project-results p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.project-results .results-note {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 15px;
+}
